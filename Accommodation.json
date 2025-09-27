@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Jain Housing PG",
+    "type": "PG",
+    "location": "Indrapuri, Bhopal",
+    "gender": "Male",
+    "rentRange": "₹4,000–₹6,500",
+    "amenities": ["Wi‑Fi", "Meals", "Attached Bathroom", "24h Water"],
+    "contact": "Owner / Agent",
+    "source": "MagicBricks"
+  },
+  {
+    "id": 2,
+    "name": "Hotel Satkar Lodge PG",
+    "type": "PG",
+    "location": "Indrapuri, Bhopal",
+    "gender": "Co‑ed",
+    "rentRange": "₹3,000–₹6,000",
+    "amenities": ["Wi‑Fi", "TV", "Meals (extra charge)"],
+    "contact": "Owner / Agent",
+    "source": "MagicBricks"
+  },
+  {
+    "id": 3,
+    "name": "Simran Girls Hostel",
+    "type": "Hostel",
+    "location": "Indrapuri, Bhopal",
+    "gender": "Female",
+    "rentRange": "₹5,500–₹6,500",
+    "amenities": ["Wi‑Fi", "Meals", "Power Backup"],
+    "contact": "Owner / Agent",
+    "source": "MagicBricks"
+  },
+  {
+    "id": 4,
+    "name": "Vandan Girls Hostel",
+    "type": "Hostel",
+    "location": "Indrapuri, Bhopal",
+    "gender": "Female",
+    "rentRange": "₹5,900–₹7,800",
+    "amenities": ["Wi‑Fi", "Meals", "Security", "Power Backup"],
+    "contact": "Owner / Agent",
+    "source": "MagicBricks"
+  },
+  {
+    "id": 5,
+    "name": "Ashirwad Girls Hostel",
+    "type": "Hostel",
+    "location": "Indrapuri, Bhopal",
+    "gender": "Female",
+    "rentRange": "₹6,000–₹6,500",
+    "amenities": ["Wi‑Fi", "Power Backup", "Veg Food", "Parking"],
+    "contact": "Owner / Agent",
+    "source": "MagicBricks"
+  },
+  {
+    "id": 6,
+    "name": "Pragati Girls Hostel",
+    "type": "Hostel",
+    "location": "Indrapuri, Bhopal",
+    "gender": "Female",
+    "rentRange": "₹5,500–₹7,000",
+    "amenities": ["Wi‑Fi", "Meals", "Security"],
+    "contact": "Owner / Agent",
+    "source": "Sulekha"
+  },
+  {
+    "id": 7,
+    "name": "Sarojini Naidu Girls Hostel",
+    "type": "Hostel",
+    "location": "Indrapuri, Bhopal",
+    "gender": "Female",
+    "rentRange": "₹5,500–₹7,000",
+    "amenities": ["Wi‑Fi", "Meals", "Clean Rooms"],
+    "contact": "Owner / Agent",
+    "source": "Sulekha"
+  },
+  {
+    "id": 8,
+    "name": "Madhupriya Girls Hostel",
+    "type": "Hostel",
+    "location": "Indrapuri, Bhopal",
+    "gender": "Female",
+    "rentRange": "₹6,000–₹6,800",
+    "amenities": ["Wi‑Fi", "Meals", "MeNear Bus Stop"],
+    "contact": "Owner / Agent",
+    "source": "Sulekha"
+  },
+  {
+    "id": 9,
+    "name": "Sai Anand Girls Hostel",
+    "type": "Hostel",
+    "location": "Indrapuri, Bhopal",
+    "gender": "Female",
+    "rentRange": "₹5,500–₹6,500",
+    "amenities": ["Wi‑Fi", "Clean Rooms", "Security"],
+    "contact": "Owner / Agent",
+    "source": "Sulekha"
+  },
+  {
+    "id": 10,
+    "name": "Hari Om Boys Hostel & Guest House",
+    "type": "Hostel",
+    "location": "Indrapuri, Bhopal",
+    "gender": "Male",
+    "rentRange": "₹6,000–₹8,500",
+    "amenities": ["AC Rooms", "Wi‑Fi", "TV", "Power Backup"],
+    "contact": "Owner / Agent",
+    "source": "RentOk"
+  }
+]

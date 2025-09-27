@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Nearby Hostels & Mess | NestAway</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+  <style>
+    body { margin: 0; font-family: Arial; }
+    #map { height: 100vh; width: 100vw; }
+  </style>
+</head>
+<body>
+
+<div id="map"></div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script>
+  // Center at Bhopal for testing (you can change to your city)
+  const center = [23.2599, 77.4126]; // Bhopal, MP
+
+  const map = L.map('map').setView(center, 15);
+
+  // OpenStreetMap tiles
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap contributors',
+    maxZoom: 19
+  }).addTo(map);
+
+  // Mock hostel/mess data
+  const places = [
+    { name: "Sunrise Boys Hostel", lat: 23.2605, lng: 77.4142 },
+    { name: "Sai Tiffin Center", lat: 23.2615, lng: 77.4115 },
+    { name: "ABC Girls PG", lat: 23.2588, lng: 77.4150 },
+    { name: "Student Stay Mess", lat: 23.2579, lng: 77.4130 }
+  ];
+
+  // Add markers to map
+  places.forEach(place => {
+    L.marker([place.lat, place.lng])
+      .addTo(map)
+      .bindPopup(`🏠 <strong>${place.name}</strong>`);
+  });
+</script>
+
+</body>
+</html>

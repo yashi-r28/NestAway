@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Join Community | NestAway</title>
+  <link rel="stylesheet" href="community.css" />
+</head>
+<body>
+ 
+    <!-- Header -->
+<header>
+  <div class="logo">NestAway 🏠</div>
+
+  <div class="header-buttons">
+    <a href="index.html" class="home-btn">Home</a>
+  </div>
+</header>
+
+
+
+  <section class="community-section">
+    <h1>Join the Community</h1>
+    <p class="subtitle">Connect with like-minded roommates and students around you.</p>
+
+    <form id="communityForm">
+      <label for="personality">Your Personality Type:</label>
+      <select id="personality" required>
+        <option value="">Select</option>
+        <option value="quiet">Quiet</option>
+        <option value="social">Social</option>
+        <option value="balanced">Balanced</option>
+      </select>
+
+      <label for="interests">Your Interests:</label>
+      <input type="text" id="interests" placeholder="e.g., Reading, Music, Gaming" required />
+
+      <label for="sleep">Sleep Schedule:</label>
+      <select id="sleep" required>
+        <option value="">Select</option>
+        <option value="early">Early Sleeper</option>
+        <option value="late">Night Owl</option>
+      </select>
+
+      <label for="cleanliness">Cleanliness Preference:</label>
+      <select id="cleanliness" required>
+        <option value="">Select</option>
+        <option value="neat">Neat & Organized</option>
+        <option value="okay">Okay with a bit of mess</option>
+      </select>
+
+      <button type="submit">Join Community</button>
+    </form>
+
+    <div id="thanksMsg" class="hidden">
+      🎉 Thank you for joining the community! We’ll match you with people who share your vibe.
+    </div>
+  </section>
+
+  <script src="community.js"></script>
+</body>
+</html>

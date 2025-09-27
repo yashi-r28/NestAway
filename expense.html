@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet">
+  <title>Expense Tracker | NestAway</title>
+  <link rel="stylesheet" href="styleexpense.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+  <div class="logo">NestAway 🏠</div>
+
+  <div class="header-buttons">
+    <a href="index.html" class="home-btn">Home</a>
+  </div>
+</header>
+
+  <!-- EXPENSE TRACKER SECTION -->
+  <section class="expense-tracker-section">
+  <div class="tracker-container">
+
+    <!-- Left: Expense Form -->
+    <div class="tracker-form">
+      <h2>📊 Monthly Expense Tracker</h2>
+
+      <!-- Budget Manager -->
+      <div class="budget-manager">
+        <h3>Set Your Monthly Budget</h3>
+        <input type="number" id="budgetInput" placeholder="Enter your budget in ₹" />
+        <button onclick="setBudget()">Submit</button>
+        <p id="budgetDisplay"></p>
+      </div>
+
+      <!-- Expense Entry -->
+      <div class="expense-entry">
+        <h3>Add an Expense</h3>
+        <input type="text" id="expenseName" placeholder="Expense name (e.g. Rent)" />
+        <input type="number" id="expenseAmount" placeholder="Amount in ₹" />
+        <button onclick="addExpense()">Add</button>
+      </div>
+
+      <!-- Expense List -->
+      <div class="expense-list">
+        <h3>Expenses This Month</h3>
+        <ul id="expenseItems"></ul>
+        <p><strong>Total Spent:</strong> ₹<span id="totalSpent">0</span></p>
+        <p><strong>Remaining Budget:</strong> ₹<span id="remainingBudget">0</span></p>
+      </div>
+    </div>
+
+    <!-- Right: Image Box -->
+    <div class="tracker-image">
+      <img src="budget.jpg.jpg" alt="Expense Illustration" />
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 NestAway. Designed by Yashi & Rajveer</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    let budget = 0;
+    let expenses = [];
+
+    function setBudget() {
+      const input = document.getElementById("budgetInput").value;
+      budget = parseFloat(input) || 0;
+      document.getElementById("budgetDisplay").innerText = "Budget set: ₹" + budget;
+      updateDisplay();
+    }
+
+    function addExpense() {
+      const name = document.getElementById("expenseName").value;
+      const amount = parseFloat(document.getElementById("expenseAmount").value) || 0;
+      if (name && amount) {
+        expenses.push({ name, amount });
+        document.getElementById("expenseName").value = '';
+        document.getElementById("expenseAmount").value = '';
+        updateDisplay();
+      }
+    }
+
+    function updateDisplay() {
+      const list = document.getElementById("expenseItems");
+      list.innerHTML = '';
+      let total = 0;
+      expenses.forEach((item) => {
+        total += item.amount;
+        const li = document.createElement("li");
+        li.innerText = `${item.name}: ₹${item.amount}`;
+        list.appendChild(li);
+      });
+      document.getElementById("totalSpent").innerText = total;
+      document.getElementById("remainingBudget").innerText = (budget - total).toFixed(2);
+    }
+  </script>
+
+</body>
+</html>

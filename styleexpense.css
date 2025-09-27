@@ -1,0 +1,145 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body Styling */
+body {
+  background-color: #072f56;
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffffcc;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2c3e50;
+}
+.header-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* reduce spacing between buttons */
+  justify-content: flex-end; /* aligns buttons to the right */
+  margin-right: 20px;
+}
+
+
+.home-btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+
+.home-btn {
+  background-color: #001f3f;
+  color: white;
+}
+
+
+
+
+
+
+
+.tracker-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Form Area */
+.tracker-form {
+  flex: 1;
+}
+
+.tracker-form h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.tracker-form h3 {
+  margin: 20px 0 10px;
+  color: #2980b9;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #001F3F;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #1d5995;
+}
+
+.expense-list ul {
+  list-style-type: none;
+  margin-top: 10px;
+}
+
+.expense-list ul li {
+  background-color: #ecf0f1;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+}
+
+/* Image Area */
+.tracker-image img {
+  width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer */
+footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+}

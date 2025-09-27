@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accommodation in Indrapuri</title>
+  <link rel="stylesheet" href="Accommodation.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>NestAway | Indrapuri Stays</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#" class="active">Accommodation</a>
+    </nav>
+  </header>
+
+  <!-- 🔍 Filters Section -->
+<div class="filters">
+  <select id="genderFilter">
+    <option value="all">All Genders</option>
+    <option value="Male">Male</option>
+    <option value="Female">Female</option>
+    <option value="Unisex">Unisex</option>
+  </select>
+
+  <select id="typeFilter">
+    <option value="all">All Types</option>
+    <option value="PG">PG</option>
+    <option value="Hostel">Hostel</option>
+    <option value="Flat">Flat</option>
+  </select>
+</div>
+
+<!-- 📦 Listings Container -->
+<div class="listings"></div>
+
+
+  <section class="filters">
+    <label for="typeFilter">Type:</label>
+    <select id="typeFilter">
+      <option value="all">All</option>
+      <option value="PG">PG</option>
+      <option value="Hostel">Hostel</option>
+      <option value="Flat">Flat</option>
+    </select>
+
+    <label for="genderFilter">Gender:</label>
+    <select id="genderFilter">
+      <option value="all">All</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Unisex">Unisex</option>
+    </select>
+  </section>
+
+  <section class="listings" id="listings"></section>
+
+  <script src="Accommodation.js"></script>
+</body>
+</html>
